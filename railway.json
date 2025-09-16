@@ -1,0 +1,9 @@
+{
+  "build": {
+    "builder": "DOCKERFILE"
+  },
+  "deploy": {
+    "startCommand": "dotnet YassirApp.API.dll",
+    "healthcheckPath": "/api/health"
+  }
+}
